@@ -1,0 +1,349 @@
+{
+  "info": {
+    "_postman_id": "62b5a368-ad95-44ab-8eba-49808ccc09fb",
+    "name": "PetStore",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52348988",
+    "_collection_link": "https://go.postman.co/collection/52348988-62b5a368-ad95-44ab-8eba-49808ccc09fb?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "AddPet",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"id\": 10,\r\n  \"category\": {\r\n    \"id\": 1,\r\n    \"name\": \"animal\"\r\n  },\r\n  \"name\": \"Bulldog\",\r\n  \"photoUrls\": [\r\n    \"https://site.com/bulldog/photo\"\r\n  ],\r\n  \"tags\": [\r\n    {\r\n      \"id\": 1,\r\n      \"name\": \"#dog\"\r\n    }\r\n  ],\r\n  \"status\": \"available\"\r\n}  ",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://petstore.swagger.io/v2/pet",
+          "protocol": "https",
+          "host": [
+            "petstore",
+            "swagger",
+            "io"
+          ],
+          "path": [
+            "v2",
+            "pet"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CreateUser",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"id\": 0,\r\n  \"username\": \"string\",\r\n  \"firstName\": \"string\",\r\n  \"lastName\": \"string\",\r\n  \"email\": \"string\",\r\n  \"password\": \"string\",\r\n  \"phone\": \"string\",\r\n  \"userStatus\": 0\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://petstore.swagger.io/v2/user",
+          "protocol": "https",
+          "host": [
+            "petstore",
+            "swagger",
+            "io"
+          ],
+          "path": [
+            "v2",
+            "user"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "AddPet - MethodPutRandomNameChangeStatus",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": 10,\r\n    \"category\": {\r\n        \"id\": 1,\r\n        \"name\": \"animal\"\r\n    },\r\n    \"name\": \"{{$randomUserName}}\",\r\n    \"photoUrls\": [\r\n        \"https://site.com/bulldog/photo\"\r\n    ],\r\n    \"tags\": [\r\n        {\r\n            \"id\": 1,\r\n            \"name\": \"#Bulldog\"\r\n        }\r\n    ],\r\n    \"status\": \"sold\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://petstore.swagger.io/v2/pet",
+          "protocol": "https",
+          "host": [
+            "petstore",
+            "swagger",
+            "io"
+          ],
+          "path": [
+            "v2",
+            "pet"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DeletePet",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text",
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://petstore.swagger.io/v2/pet/10",
+          "protocol": "https",
+          "host": [
+            "petstore",
+            "swagger",
+            "io"
+          ],
+          "path": [
+            "v2",
+            "pet",
+            "10"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PostNegativeNULLValue",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"id\": NULL,\r\n  \"category\": {\r\n    \"id\": 1,\r\n    \"name\": \"animal\"\r\n  },\r\n  \"name\": \"Bulldog\",\r\n  \"photoUrls\": [\r\n    \"https://site.com/bulldog/photo\"\r\n  ],\r\n  \"tags\": [\r\n    {\r\n      \"id\": 1,\r\n      \"name\": \"#dog\"\r\n    }\r\n  ],\r\n  \"status\": \"available\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://petstore.swagger.io/v2/pet",
+          "protocol": "https",
+          "host": [
+            "petstore",
+            "swagger",
+            "io"
+          ],
+          "path": [
+            "v2",
+            "pet"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "VerifyRegistration",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/x-www-form-urlencoded",
+            "type": "text"
+          },
+          {
+            "key": "Accept",
+            "value": "application/x-www-form-urlencoded",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "first_name",
+              "value": "Jhon",
+              "type": "text",
+              "uuid": "a9a969f7-3257-4d3d-b832-cb8348364f5f"
+            },
+            {
+              "key": "last_name",
+              "value": "Makswell",
+              "type": "text",
+              "uuid": "f963ce6d-0bcc-40ca-8de7-ec655a943d35"
+            },
+            {
+              "key": "email ",
+              "value": "test1@mail.ru",
+              "type": "text",
+              "uuid": "f1a56eca-3f9e-4b35-adb0-bd54ba102a8e"
+            },
+            {
+              "key": "phone",
+              "value": "89078907678",
+              "type": "text",
+              "uuid": "c426f282-220c-4f05-8659-ba6501ce75d8"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://test-form.nmtechnologies.org/register",
+          "protocol": "https",
+          "host": [
+            "test-form",
+            "nmtechnologies",
+            "org"
+          ],
+          "path": [
+            "register"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "OAuthToken",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_02of}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/x-www-form-urlencoded",
+            "type": "text"
+          },
+          {
+            "key": "Accept",
+            "value": "application/x-www-form-urlencoded",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "first_name",
+              "value": "Jhon",
+              "type": "text",
+              "uuid": "a9a969f7-3257-4d3d-b832-cb8348364f5f"
+            },
+            {
+              "key": "last_name",
+              "value": "Makswell",
+              "type": "text",
+              "uuid": "f963ce6d-0bcc-40ca-8de7-ec655a943d35"
+            },
+            {
+              "key": "email ",
+              "value": "test1@mail.ru",
+              "type": "text",
+              "uuid": "f1a56eca-3f9e-4b35-adb0-bd54ba102a8e"
+            },
+            {
+              "key": "phone",
+              "value": "89078907678",
+              "type": "text",
+              "uuid": "c426f282-220c-4f05-8659-ba6501ce75d8"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://test-form.nmtechnologies.org/register",
+          "protocol": "https",
+          "host": [
+            "test-form",
+            "nmtechnologies",
+            "org"
+          ],
+          "path": [
+            "register"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "auth_secret_02of",
+      "secret": true
+    }
+  ]
+}
